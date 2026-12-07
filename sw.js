@@ -1,8 +1,8 @@
-/* Офлайн-кэш для Индикатора сложности расписания.
+/* Офлайн-кэш для НАГРУЗКОМЕТРА ШКОЛЬНИКА.
    Файл должен лежать рядом с index.html в опубликованной папке сайта. */
 'use strict';
 
-const CACHE_NAME = 'planner-offline-v1';
+const CACHE_NAME = 'planner-offline-v2';
 const APP_URL = self.registration.scope;
 const INDEX_URL = new URL('index.html', APP_URL).href;
 const SHELL_URLS = [APP_URL, INDEX_URL];
